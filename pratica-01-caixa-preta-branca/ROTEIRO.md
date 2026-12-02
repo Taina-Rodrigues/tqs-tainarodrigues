@@ -147,9 +147,11 @@ node --test --experimental-test-coverage test/caixa-preta.test.js
 
 Role até o **fim** da saída, até o trecho `start of coverage report`. Procure a linha do `ingresso.js`:
 
+**Cobertura da caixa-preta (Passo 5):** linhas não percorridas: nenhuma (ingresso.js com 100% de linhas, 100% de ramos e 100% de funções). O que há nessas linhas: não se aplica, pois não houve linhas descobertas. Mesmo assim, a cobertura de 100% não prova que o código está certo: a promoção de adolescente na quarta-feira foi executada pelos testes, mas nenhum deles esperava o valor correto para ela, então o defeito passou despercebido.
+
 ```
-# file          | line % | branch % | funcs % | uncovered lines
-#  ingresso.js  |  ...   |   ...    |   ...   | ...
+file         | line % | branch % | funcs % | uncovered lines
+ ingresso.js | 100.00 |   100.00 |  100.00 |
 ```
 
 A coluna **`uncovered lines`** mostra as linhas que **nenhum** teste de caixa-preta percorreu. Abra o `src/ingresso.js` e veja o que está nessas linhas. Anote na ficha.
